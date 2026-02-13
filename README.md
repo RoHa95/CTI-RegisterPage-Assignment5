@@ -1,16 +1,35 @@
-# React + Vite
+## 🚀 Features
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+✅ Single Page Register Form
 
-Currently, two official plugins are available:
+✅ Form validation with Yup
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+✅ Integration using yupResolver
 
-## React Compiler
+✅ Real-time error messages
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+✅ Password validation (number required)
 
-## Expanding the ESLint configuration
+✅ Required checkbox validation (e.g., Terms & Conditions)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+✅ Responsive design with Tailwind CSS
+
+✅ Clean and modern UI
+
+## 🛠 Tech Stack
+
+- React
+- React Hook Form
+- Yup
+- @hookform/resolvers
+- Tailwind CSS
+- Vite
+
+## ▶️ How to Run the Project
+- Navigate to the Folder 
+   cd countries-explorer
+- Install dependencies
+   npm install (i)
+- Run the Project
+   npm run dev 
+   and open the localhost on your browser
